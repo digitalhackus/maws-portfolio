@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Momentum Auto Works | Responsible Car Care in Islamabad</title>
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Momentum Auto Works is a professional car workshop in Soan Garden, Islamabad, focused on proper diagnostics, honest advice, and long-term reliability." />
+    <meta name="keywords"
+        content="Momentum Auto Works, car workshop Islamabad, Soan Garden, PWD, diagnostics, car maintenance, mechanical repairs, electrical repairs" />
+    <meta name="author" content="Momentum Auto Works" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./1.png" />
+
+    <style>
+        :root {
+            --bg: #0b0b0b;
+            --panel: #121212;
+            --text: #e6e6e6;
+            --muted: #bdbdbd;
+            --border: #2a2a2a;
+            --red: #c63b32;
+            --green: #25D366;
+            --radius: 18px;
+            --max: 1100px;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            background: rgba(11, 11, 11, .96);
+            border-bottom: 1px solid var(--border);
+            z-index: 10;
+        }
+
+        .headerInner {
+            max-width: var(--max);
+            margin: auto;
+            padding: 12px 16px;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav {
+            display: flex;
+            gap: 14px;
+            white-space: nowrap;
+        }
+
+        .navLink {
+            color: var(--muted);
+            text-decoration: underline;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .navLink:hover {
+            text-decoration: none;
+            color: var(--text);
+        }
+
+        /* Main */
+        main {
+            max-width: var(--max);
+            margin: auto;
+            padding: 24px 16px;
+        }
+
+        section {
+            margin-top: 32px;
+        }
+
+        /* HERO (updated to 2-column) */
+        .hero {
+            text-align: left;
+        }
+
+        .heroGrid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 28px;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .heroGrid {
+                grid-template-columns: 1fr 1.2fr;
+            }
+        }
+
+        .heroLogo img {
+            width: 100%;
+            max-width: 420px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        h1 {
+            margin: 0 0 14px 0;
+            font-size: clamp(28px, 4.8vw, 36px);
+            font-weight: 700;
+        }
+
+        .heroText {
+            font-size: 18px;
+            color: var(--muted);
+            max-width: 75ch;
+            margin: 0 0 12px 0;
+        }
+
+        .btnRow {
+            margin-top: 18px;
+            display: flex;
+            justify-content: flex-start;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 14px 18px;
+            border-radius: 16px;
+            border: 2px solid var(--red);
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 700;
+            min-width: 220px;
+            text-align: center;
+        }
+
+        .btnWa {
+            border-color: var(--green)
+        }
+
+        .note {
+            margin-top: 12px;
+            color: var(--muted);
+            font-size: 18px;
+        }
+
+        /* Section blocks */
+        .card {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 18px;
+        }
+
+        .title {
+            font-size: 20px;
+            font-weight: 700;
+            margin: 0 0 12px 0;
+        }
+
+        .body {
+            font-size: 18px;
+            color: var(--muted);
+        }
+
+        .body p {
+            margin: 0 0 12px 0
+        }
+
+        .list {
+            padding-left: 18px;
+            margin: 0;
+        }
+
+        .list li {
+            margin: 0 0 10px 0
+        }
+
+        /* Services grid */
+        .servicesGrid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        @media(min-width:900px) {
+            .servicesGrid {
+                grid-template-columns: 1fr 1fr
+            }
+        }
+
+        /* Map */
+        .mapCard {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 18px;
+        }
+
+        .mapFrame {
+            margin-top: 12px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+
+        iframe {
+            width: 100%;
+            height: 400px;
+            border: 0;
+            display: block;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px 16px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="headerInner">
+            <nav>
+                <a class="navLink" href="https://www.instagram.com/momentumaw/" target="_blank"
+                    rel="noopener noreferrer">Instagram</a>
+                <a class="navLink" href="https://www.tiktok.com/@maws.pk" target="_blank"
+                    rel="noopener noreferrer">TikTok</a>
+                <a class="navLink" href="https://www.facebook.com/profile.php?id=61581450630950" target="_blank"
+                    rel="noopener noreferrer">Facebook</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO (replaced, nothing else changed) -->
+        <section class="hero">
+            <div class="heroGrid">
+
+                <div class="heroLogo">
+                    <img src="./1.png" alt="Momentum Auto Works logo">
+                </div>
+
+                <div class="heroContent">
+                    <h1>Every Car Deserves Proper Care.</h1>
+
+                    <p class="heroText">
+                        Responsible car care in Islamabad, built for car owners who want proper diagnostics, honest
+                        advice, and
+                        work done correctly the first time.
+                    </p>
+
+                    <p class="heroText">
+                        Momentum Auto Works is a professional car workshop in Soan Garden, Islamabad, focused on
+                        long-term
+                        reliability, not quick fixes.
+                    </p>
+
+                    <div class="btnRow">
+                        <a class="btn btnWa" href="https://wa.me/923025752067?text=Can%20I%20get%20an%20appointment%3F"
+                            target="_blank" rel="noopener noreferrer">
+                            Book Appointment
+                        </a>
+
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=33.5621718,73.1473172"
+                            target="_blank" rel="noopener noreferrer">
+                            Get Directions
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- WHO THIS IS FOR -->
+        <section class="card">
+            <p class="title">WHO THIS IS FOR</p>
+            <div class="body">
+                <p>If this sounds like you</p>
+                <ul class="list">
+                    <li>You care about your car.</li>
+                    <li>You don’t have time for guesswork, repeat visits, or unclear work.</li>
+                    <li>You want to understand what’s being done, why it’s needed, and how it affects your car long
+                        term.</li>
+                </ul>
+                <p>Momentum Auto Works is built for you.</p>
+            </div>
+        </section>
+
+        <!-- WHAT MAW IS -->
+        <section class="card">
+            <p class="title">WHAT MOMENTUM AUTO WORKS IS</p>
+            <div class="body">
+                <p>Momentum Auto Works is a car workshop built by car owners who were tired of poor workshop
+                    experiences.</p>
+                <p>We focus on proper diagnostics, manufacturer-recommended procedures, and genuine, reliable parts.</p>
+                <p>Our goal is simple. Do the right work, for the right reason, with respect for the car and the owner’s
+                    time.</p>
+            </div>
+        </section>
+
+        <!-- WHY -->
+        <section class="card">
+            <p class="title">WHY THIS WORKSHOP EXISTS</p>
+            <div class="body">
+                <p>Too many car owners feel anxious when something goes wrong.</p>
+                <ul class="list">
+                    <li>Problems are guessed instead of diagnosed.</li>
+                    <li>Temporary fixes lead to repeat visits.</li>
+                    <li>Parts and quality are unclear.</li>
+                    <li>Time is wasted.</li>
+                    <li>Responsibility is missing.</li>
+                </ul>
+                <p>Momentum Auto Works exists to replace that experience with clarity, responsibility, and proper car
+                    care.</p>
+            </div>
+        </section>
+
+        <!-- HOW WE WORK -->
+        <section class="card">
+            <p class="title">HOW WE WORK</p>
+            <div class="body">
+                <p>We begin by understanding the car and how it is used.</p>
+                <p>Daily mileage, driving conditions, timing, and owner expectations all matter.</p>
+                <p>We diagnose before we repair.</p>
+                <p>We follow proper procedures.</p>
+                <p>We replace parts only when required.</p>
+                <p>The goal is to fix the problem properly, not temporarily.</p>
+            </div>
+        </section>
+
+        <!-- WHAT WE HELP WITH -->
+        <section class="card">
+            <p class="title">WHAT WE HELP YOU WITH</p>
+            <div class="body">
+                <ul class="list">
+                    <li><strong>Full car checkup and diagnostics</strong><br>For when you want to understand what’s actually going on before any work begins.
+                    </li>
+                    <li><strong>Routine maintenance and oil changes</strong><br>Done by the book, using the correct specifications for your engine and usage.
+                    </li>
+                    <li><strong>Mechanical and electrical repairs</strong><br>Proper fault finding and clean fixes, not shortcuts.
+                    </li>
+                    <li><strong>Usage-based tuning and advice</strong><br>Maintenance and recommendations based on how you actually drive.
+                    </li>
+                    <li><strong>Part replacement when required</strong><br>Only when needed, using genuine and reliable parts.
+                    </li>
+                    <li><strong>Detailing and protection</strong><br>Care that respects the car’s surfaces, materials, and condition.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- GUIDANCE -->
+        <section class="card">
+            <p class="title">CLEAR GUIDANCE, NOT SALES TALK</p>
+            <div class="body">
+                <p>We don’t just work on cars.</p>
+                <p>We guide car owners.</p>
+                <p>We explain what’s needed, what can wait, and why.</p>
+                <p>Our advice is practical, honest, and based on your car and your usage.</p>
+                <p>No pressure. No unnecessary work.</p>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="card">
+            <p class="title">WHAT TO EXPECT WHEN YOU VISIT</p>
+            <div class="body">
+                <ul class="list">
+                    <li>A calm, organized workspace.</li>
+                    <li>Clear communication before work begins.</li>
+                    <li>Your car protected while it’s being worked on.</li>
+                    <li>A comfortable waiting area where you can relax.</li>
+                </ul>
+                <p>Your car’s service history and preferences are recorded for future visits.</p>
+            </div>
+        </section>
+
+        <!-- FOR OWNERS -->
+        <section class="card">
+            <p class="title">FOR CAR OWNERS</p>
+            <div class="body">
+                <p>Momentum Auto Works is a space where car owners can ask questions, discuss real problems, and
+                    understand their cars better.</p>
+                <p>We also share practical car knowledge and conduct informative sessions at the workshop for owners who
+                    want to learn and be more involved.</p>
+            </div>
+        </section>
+
+        <!-- LOCATION -->
+        <section class="mapCard">
+            <p class="title">LOCATION AND SERVICE AREA</p>
+            <div class="body">
+                <p><strong>Momentum Auto Works</strong><br>
+        Plot 5, Block C, Main Avenue<br>
+        Soan Garden, Islamabad
+                </p>
+                <p>We serve car owners in Soan Garden, PWD, and surrounding areas of Islamabad.</p>
+            </div>
+
+            <div class="mapFrame">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3324.661436546384!2d73.1473172!3d33.562171799999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfed773b0e4af7%3A0xf4f913103a19dfa5!2sMomentum%20Auto%20Works!5e0!3m2!1sen!2s!4v1765676740928"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- BOOK -->
+        <section class="card">
+            <p class="title">BOOK AN APPOINTMENT</p>
+            <div class="btnRow">
+                <a class="btn btnWa" href="https://wa.me/923025752067?text=Can%20I%20get%20an%20appointment%3F"
+                    target="_blank" rel="noopener noreferrer">
+                    Book Appointment
+                </a>
+                <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=33.5621718,73.1473172"
+                    target="_blank" rel="noopener noreferrer">
+                    Get Directions
+                </a>
+            </div>
+            <p class="note">Every Car Deserves Proper Care.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        Momentum Auto Works<br>
+  Plot 5, Block C, Main Avenue, Soan Garden, Islamabad<br>
+  Hours: 9:00 AM to 9:00 PM
+    </footer>
+
+</body>
+
+</html>
